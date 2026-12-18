@@ -1,0 +1,123 @@
+﻿section,thai,title,pdf_start,printed_page,commentary_chapter_pdf_start
+A1,ขอบเขตระบบ,Scope,69,16.1-1,363
+A2,มาตรฐานที่อ้างถึง,"Referenced Specifications, Codes, and Standards",70,16.1-2,363
+A3,วัสดุและคุณสมบัติ,Material,74,16.1-6,363
+A4,เอกสารออกแบบ,Structural Design Documents and Specifications,79,16.1-11,363
+A5,การอนุมัติ,Approvals,82,16.1-14,363
+B1,ภาพรวม,General Provisions,83,16.1-15,378
+B2,แรงและชุดแรง,Loads and Load Combinations,83,16.1-15,378
+B3,หลักการออกแบบ,Design Basis,83,16.1-15,378
+B4,คุณสมบัติสมาชิก,Member Properties,87,16.1-19,378
+B5,ผลิตและติดตั้ง,Fabrication and Erection,93,16.1-25,378
+B6,ระบบคุณภาพ,Quality Control and Quality Assurance,93,16.1-25,378
+B7,โครงสร้างเดิม,Evaluation of Existing Structures,93,16.1-25,378
+B8,ค่าคลาดเคลื่อนมิติ,Dimensional Tolerances,93,16.1-25,378
+C1,ข้อกำหนดด้านเสถียรภาพ,General Stability Requirements,94,16.1-26,401
+C2,แรงที่ต้องรับ,Calculation of Required Strengths,95,16.1-27,401
+C3,กำลังที่ใช้ได้,Calculation of Available Strengths,99,16.1-31,401
+D1,ความชะลูด,Slenderness Limitations,100,16.1-32,413
+D2,กำลังดึง,Tensile Strength,100,16.1-32,413
+D3,พื้นที่สุทธิประสิทธิผล,Effective Net Area,101,16.1-33,413
+D4,ชิ้นประกอบ,Built-Up Members,101,16.1-33,413
+D5,ชิ้นต่อด้วยหมุด,Pin-Connected Members,103,16.1-35,413
+D6,แผ่นตา,Eyebars,104,16.1-36,413
+E1,การเลือกโหมด,General Provisions,106,16.1-38,421
+E2,ความยาวประสิทธิผล,Effective Length,108,16.1-40,421
+E3,โก่งดัด,Flexural Buckling of Members without Slender Elements,108,16.1-40,421
+E4,บิดและโก่งพร้อมบิด,Torsional and Flexural-Torsional Buckling of Single Angles and Members without Slender Elements,109,16.1-41,421
+E5,ฉากเดี่ยว,Single-Angle Compression Members,111,16.1-43,421
+E6,ชิ้นประกอบ,Built-Up Members,113,16.1-45,421
+E7,แผ่นชะลูด,Members with Slender Elements,116,16.1-48,421
+F1,Cb และข้อทั่วไป,General Provisions,120,16.1-52,438
+F2,I compact แกนหลัก,Doubly Symmetric Compact I-Shaped Members and Channels Bent About Their Major Axis,121,16.1-53,438
+F3,I ปีกบาง,Doubly Symmetric I-Shaped Members with Compact Webs and Noncompact or Slender Flanges Bent About Their Major Axis,123,16.1-55,438
+F4,I เอวไม่ชะลูดกรณีอื่น,Other I-Shaped Members with Compact or Noncompact Webs Bent About Their Major Axis,124,16.1-56,438
+F5,I เอวชะลูด,Doubly Symmetric and Singly Symmetric I-Shaped Members with Slender Webs Bent About Their Major Axis,128,16.1-60,438
+F6,I และรางน้ำแกนรอง,I-Shaped Members and Channels Bent About Their Minor Axis,129,16.1-61,438
+F7,HSS เหลี่ยมและกล่อง,Square and Rectangular HSS and Box Sections,130,16.1-62,438
+F8,HSS กลม,Round HSS,133,16.1-65,438
+F9,T และฉากคู่,Tees and Double Angles Loaded in the Plane of Symmetry,133,16.1-65,438
+F10,ฉากเดี่ยว,Single Angles,136,16.1-68,438
+F11,แท่งตัน,Rectangular Bars and Rounds,139,16.1-71,438
+F12,รูปไม่สมมาตร,Unsymmetrical Shapes,139,16.1-71,438
+F13,สัดส่วนและรูที่ปีก,Proportions of Beams and Girders,140,16.1-72,438
+G1,ตัวคูณกำลัง,General Provisions,143,16.1-75,464
+G2,เอว I และรางน้ำ,I-Shaped Members and Channels,143,16.1-75,464
+G3,ฉากและตัวที,Single Angles and Tees,148,16.1-80,464
+G4,HSS เหลี่ยมและรูปสมมาตร,"Rectangular HSS, Box Sections, and Other Singly and Doubly Symmetric Members",148,16.1-80,464
+G5,HSS กลม,Round HSS,148,16.1-80,464
+G6,เฉือนแกนรอง,Doubly Symmetric and Singly Symmetric Members Subjected to Minor-Axis Shear,149,16.1-81,464
+G7,ช่องเปิดในเอว,Beams and Girders with Web Openings,149,16.1-81,464
+H1,แรงแกนกับดัดของรูปสมมาตร,Doubly and Singly Symmetric Members Subjected to Flexure and Axial Force,150,16.1-82,472
+H2,ความเค้นตามแกนหลัก,Unsymmetric and Other Members Subjected to Flexure and Axial Force,152,16.1-84,472
+H3,บิดและแรงร่วม,"Members Subjected to Torsion and Combined Torsion, Flexure, Shear, and/or Axial Force",153,16.1-85,472
+H4,ปีกดึงมีรู,Rupture of Flanges with Bolt Holes and Subjected to Tension,155,16.1-87,472
+I1,วิธีและขอบเขตวัสดุ,General Provisions,157,16.1-89,486
+I2,แรงตามแกน,Axial Force,163,16.1-95,486
+I3,ดัด,Flexure,168,16.1-100,486
+I4,เฉือน,Shear,174,16.1-106,486
+I5,ดัดร่วมแรงแกน,Combined Flexure and Axial Force,176,16.1-108,486
+I6,การป้อนและถ่ายแรง,Load Transfer,177,16.1-109,486
+I7,ไดอะแฟรมและตัวรวบแรง,Composite Diaphragms and Collector Beams,180,16.1-112,486
+I8,หัวหมุดและตัวยึด,Steel Anchors,181,16.1-113,486
+J1,หลักจุดต่อ,General Provisions,189,16.1-121,541
+J2,รอยเชื่อม,Welds and Welded Joints,192,16.1-124,541
+J3,สลักและเกลียว,"Bolts, Threaded Parts, and Bolted Connections",202,16.1-134,541
+J4,ชิ้นส่วนที่ได้รับแรง,Affected Elements of Members and Connecting Elements,213,16.1-145,541
+J5,แผ่นเสริมความหนา,Fillers,215,16.1-147,541
+J6,รอยต่อสมาชิก,Splices,215,16.1-147,541
+J7,การกดแบก,Bearing Strength,216,16.1-148,541
+J8,ฐานเสา,Column Bases and Bearing on Concrete,216,16.1-148,541
+J9,พุกและส่วนฝัง,Anchor Rods and Embedments,217,16.1-149,541
+J10,แรงกระจุก,Flanges and Webs with Concentrated Forces,218,16.1-150,541
+K1,ตัวแปรและขอบเขต,General Provisions and Parameters for HSS Connections,225,16.1-157,592
+K2,แรงกระจุก,Concentrated Forces on HSS,228,16.1-160,592
+K3,จุดต่อโครงถัก,HSS-to-HSS Truss Connections,228,16.1-160,592
+K4,จุดต่อรับโมเมนต์,HSS-to-HSS Moment Connections,232,16.1-164,592
+K5,รอยเชื่อมเข้าท่อ,Welds of Plates and Branches to HSS,236,16.1-168,592
+L1,เกณฑ์การใช้งาน,General Provisions,242,16.1-174,610
+L2,แอ่น,Deflections,242,16.1-174,610
+L3,โยก,Drift,242,16.1-174,610
+L4,สั่น,Vibration,243,16.1-175,610
+L5,เคลื่อนจากลม,Wind-Induced Motion,243,16.1-175,610
+L6,อุณหภูมิ,Thermal Expansion and Contraction,243,16.1-175,610
+L7,การลื่น,Connection Slip,243,16.1-175,610
+M1,เอกสารผลิตและติดตั้ง,Fabrication and Erection Documents,244,16.1-176,616
+M2,กระบวนการผลิต,Fabrication,244,16.1-176,616
+M3,การทาสี,Shop Painting,247,16.1-179,616
+M4,การติดตั้ง,Erection,248,16.1-180,616
+N1,ขอบเขต,General Provisions,250,16.1-182,622
+N2,ระบบ QC,Fabricator and Erector Quality Control Program,251,16.1-183,622
+N3,เอกสาร,Fabricator and Erector Documents,252,16.1-184,622
+N4,คุณสมบัติผู้ตรวจ,Inspection and Nondestructive Testing Personnel,253,16.1-185,622
+N5,งานตรวจขั้นต่ำ,Minimum Requirements for Inspection of Structural Steel Buildings,254,16.1-186,622
+N6,ผู้ผลิตที่ได้รับอนุมัติ,Approved Fabricators and Erectors,261,16.1-193,622
+N7,งานไม่สอดคล้อง,Nonconforming Material and Workmanship,261,16.1-193,622
+N8,งานเคลือบ,Minimum Requirements for Shop- or Field-Applied Coatings,262,16.1-194,622
+1.1,ข้อทั่วไป,General Requirements,263,16.1-195,640
+1.2,วิเคราะห์ยืดหยุ่น,Design by Elastic Analysis,263,16.1-195,640
+1.3,วิเคราะห์ไม่ยืดหยุ่น,Design by Inelastic Analysis,265,16.1-197,640
+2.1,ท่อเหลี่ยมกรอกคอนกรีต,Rectangular Filled Composite Members,270,16.1-202,656
+3.1,ขอบเขต,General Provisions,272,16.1-204,657
+3.2,ช่วงความเค้น,Calculation of Maximum Stresses and Stress Ranges,273,16.1-205,657
+3.3,วัสดุและรอยเชื่อม,Plain Material and Welded Joints,273,16.1-205,657
+3.4,สลักและเกลียว,Bolts and Threaded Parts,275,16.1-207,657
+3.5,ผลิตและติดตั้ง,Fabrication and Erection Requirements for Fatigue,276,16.1-208,657
+3.6,NDT,Nondestructive Examination Requirements for Fatigue,277,16.1-209,657
+4.1,เป้าหมาย,General Provisions,298,16.1-230,665
+4.2,การวิเคราะห์,Structural Design for Fire Conditions by Analysis ,299,16.1-231,665
+4.3,การรับรองด้วยผลทดสอบ,Design by Qualification Testing,314,16.1-246,665
+5.1,ขอบเขต,General Provisions,335,16.1-267,696
+5.2,คุณสมบัติวัสดุ,Material Properties,335,16.1-267,696
+5.3,การวิเคราะห์,Evaluation by Structural Analysis,336,16.1-268,696
+5.4,ทดสอบโหลด,Evaluation by Load Tests,337,16.1-269,696
+5.5,รายงาน,Evaluation Report,338,16.1-270,696
+6.1,ข้อทั่วไป,General Provisions,339,16.1-271,700
+6.2,ค้ำเสา,Column Bracing,340,16.1-272,700
+6.3,ค้ำคาน,Beam Bracing,341,16.1-273,700
+6.4,ค้ำคานเสา,Beam-Column Bracing,345,16.1-277,700
+7.1,ข้อทั่วไป,General Stability Requirements,347,16.1-279,716
+7.2,วิธีความยาวประสิทธิผล,Effective Length Method,347,16.1-279,716
+7.3,วิธีอันดับหนึ่ง,First-Order Analysis Method,348,16.1-280,716
+8.1,ผลอันดับสอง,Approximate Second-Order Elastic Analysis,351,16.1-283,727
+8.2,กระจายโมเมนต์,Approximate Inelastic Moment Redistribution,354,16.1-286,727
